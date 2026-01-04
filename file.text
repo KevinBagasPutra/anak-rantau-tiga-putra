@@ -1,0 +1,35 @@
+anak-rantau-tiga-putra/
+├── app/
+│   ├── globals.css
+│   ├── layout.tsx
+│   ├── page.tsx
+│   ├── about/
+│   │   └── page.tsx
+│   ├── products/
+│   │   └── page.tsx
+│   ├── contact/
+│   │   └── page.tsx
+│   └── api/
+│       └── contact/
+│           └── route.ts
+├── components/
+│   ├── Header.tsx
+│   ├── Footer.tsx
+│   ├── Hero.tsx
+│   ├── Benefits.tsx
+│   ├── WhyUs.tsx
+│   ├── Shipping.tsx
+│   ├── ProductCard.tsx
+│   ├── ContactForm.tsx
+│   ├── ContactInfo.tsx
+│   ├── Stats.tsx
+│   ├── Values.tsx
+│   ├── SocialFloat.tsx
+│   └── AnnouncementBar.tsx
+├── lib/
+│   ├── animations.ts
+│   └── constants.ts
+├── public/
+│   ├── images/
+│   └── fonts/
+└── package.json
